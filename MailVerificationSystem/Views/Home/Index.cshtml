@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container mt-5">
+    <div class="text-center p-5 rounded shadow-lg" style="background-color: #1E3A8A; color: #ffffff;">
+        <h1 class="display-4 mb-3">📧 Mail Verification System</h1>
+        <p class="lead mb-4">Register, verify your email, and ensure secure access.</p>
+
+        <a href="/User/Register" class="btn btn-light btn-lg fw-bold shadow-sm">
+            Register Now
+        </a>
+    </div>
+
+    <div class="row mt-5 justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm" style="border-radius: 15px;">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">How it works</h5>
+                    <p class="card-text">
+                        1. Click <strong>Register</strong> to create an account.<br />
+                        2. Check your email and click the verification link.<br />
+                        3. Once verified, your account becomes active.<br />
+                        4. Experience a professional, secure email verification system.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f4f6f9;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        min-height: 100vh;
+    }
+
+    .btn-light {
+        color: #1E3A8A;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+        .btn-light:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+    .card {
+        padding: 20px;
+        border: none;
+    }
+
+    .card-title {
+        font-size: 1.5rem;
+    }
+</style>
